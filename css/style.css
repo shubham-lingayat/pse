@@ -1,0 +1,599 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+@font-face {
+  font-family: "Museo Sans";
+  src: url("fonts/Museo_Sans_700.woff2") format("woff2"),
+       url("fonts/Museo_Sans_700.woff") format("woff"),
+       url("fonts/Museo_Sans_700.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --purple: #4b1d3a;
+  --light: #f1f3fa;
+  --dark: #1c1c1c;
+  --yellow: #ffcb0b;
+  --blue: #00274b;
+  --orange: #00274b;
+  --grey: #f3f2f4;
+  --open-sans: 'Open Sans', sans-serif;
+  --hfont: 'Archivo', sans-serif;
+  --museo: "Museo Sans", sans-serif;
+}
+
+body {
+  font-size: 14px;
+  font-family: var(--open-sans);
+  font-display: swap;
+  box-sizing: border-box;
+}
+
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--open-sans);
+}
+.archivo_font {
+  font-family: var(--hfont);
+}
+.museo_font {
+  font-family: var(--museo);
+}
+
+/* Header CSS */
+.logo_01{
+  height: 120px;
+  margin-bottom: -50px;
+}
+.nav_01{
+  box-shadow: 0px 4px 4px 0px #0000001A;
+}
+.arrow_box{
+  background: linear-gradient(270deg, #000E38 0%, #3F186A 100%);
+}
+.register_btn{
+  border: 2px solid #000E38;
+  cursor: pointer;
+}
+.text_btn_box{
+  font-size: 13px;
+}
+/* /Header CSS */
+
+/* Hero Section */
+.hero_section{
+  background: linear-gradient(89.72deg, #000E38 0.22%, #3F186A 52.52%);
+  min-height: 63vh;
+}
+.banner_heading{
+  height: 63vh;
+}
+.submit_btn{
+  border: 2px solid #fff;
+  cursor: pointer;
+  background: border-box;
+  min-width: 65%;
+}
+.submit_btn img{
+  height: 15px;
+  width: 15px;
+}
+.form_container{
+  height: 63vh;
+}
+.form_box input, .form_box textarea{
+  background: #3F186A;
+  border: unset !important;
+  color: #FFFFFF;
+}
+/* .font_large_banner{
+  font-size: calc(1.375rem + 1.5vw) !important;
+} */
+.hero_section .gradient_text{
+  background: linear-gradient(180deg, #FFCC81 0%, #E9C79F 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+.hero_section .font_large{
+  font-size: 52px;
+}
+.hero_section .date_venue{
+  border: 1.33px solid #00000021;
+  background: linear-gradient(180deg, #FFCC81 -43.71%, #E9C79F 118.98%);
+}
+.hero_section .small_font{
+  font-size: 13px;
+}
+.hero_section .date_venue p {
+  background: linear-gradient(360deg, #000E38 0%, #3F186A 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+  color: transparent !important;
+}
+.date_venue_box_01{
+  border-style: solid;
+  border-right: 1.33px;
+  border-image-source: linear-gradient(360deg, #000E38 0%, #3F186A 100%);
+}
+.font_large_banner {
+  font-size: 45px;
+}
+.top_heading{
+  font-size: 35px;
+}
+.heading_lower_text{
+  font-size: 20px;
+}
+.form_box{
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.2) 0%, rgba(6, 21, 50, 0.2) 100%);
+}
+.vertical-marquee {
+  height: 63vh;
+  overflow: hidden;
+}
+
+.marquee-track {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  animation: scrollUp 20s linear infinite;
+}
+
+.marquee-track img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.vertical-marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+}
+@keyframes scrollUp {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-50%);
+  }
+}
+
+/* /Hero Section */
+
+/* Stats Section */
+
+.stats_box p {
+  background: linear-gradient(90deg, #010E39 0%, #0344A2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text; /* fallback */
+  color: transparent;
+}
+.stats_box .stats_img {
+  height: 100%;
+  position: absolute;
+  top: 0;
+  width: auto;
+}
+.stats_box .stats_img.left_01 {
+  left:0;
+}
+.stats_box .stats_img.right_01 {
+  right:0;
+}
+
+/* /Stats Section */
+
+/* Participating Schools Section */
+.participating_schools h2{
+  background: linear-gradient(360deg, #000E38 0%, #3F186A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text; /* fallback */
+  color: transparent;
+}
+.school_box img{
+  height: 86px;
+  object-fit: contain;
+}
+
+.school_carousel {
+    position: relative;
+}
+.school_carousel .owl-nav img {
+    width: 20px;
+}
+.school_carousel .owl-nav{
+    position: absolute;
+    width: 100%;
+    top: 30%;
+}
+.school_carousel .owl-nav .owl-next{
+    position: absolute;
+    right: -40px;
+}
+.school_carousel .owl-nav .owl-prev{
+    position: absolute;
+    left: -60px;
+}
+.school_carousel .owl-nav .owl-next, .school_carousel .owl-nav .owl-prev {
+    border: 1px solid #E1E4ED !important;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 35px;
+    width: 35px;
+}
+.school_carousel .owl-nav .owl-next:hover, .school_carousel .owl-nav .owl-prev:hover{
+    background-color: #000 !important;
+}
+.school_carousel .owl-nav .owl-next:hover img, .school_carousel .owl-nav .owl-prev:hover img{
+    filter: invert(1);
+}
+
+@media (max-width:767px) and (min-width:600px){
+.school_carouselContainer{
+padding: 0px 80px !important;
+}
+}
+
+
+@media (max-width:600px){
+    .school_carousel .owl-nav{
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    }
+    .school_carousel .owl-nav .owl-next, .school_carousel .owl-nav .owl-prev{
+        position: static;
+    }
+}
+
+/* /Participating Schools Section */
+
+/* Choose the School That Fits You Best */
+.choose_school h2{
+  background: linear-gradient(360deg, #000E38 0%, #3F186A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text; /* fallback */
+  color: transparent;
+}
+.choose_box{
+  background-size: cover;
+  background-position-x: center;
+  background-position-y: top;
+  height: 405px;
+  background-repeat: no-repeat;
+  position: relative;
+  border-radius: 17px;
+  overflow: hidden;
+}
+.choose_box::after {
+  content: '';
+  background: linear-gradient(360deg, #000000 0%, rgba(0, 0, 0, 0) 100%);
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+}
+.choose_box h5, .choose_box p{
+  z-index: 2;
+}
+.why_choose .owl-dots{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+.why_choose .owl-dots .owl-dot{
+  width: 12px;
+  height: 12px;
+  background: #ddd;
+  border-radius: 100%;
+  opacity: 1;
+}
+.why_choose .owl-dots .owl-dot.active{
+  background: #010E39;
+}
+
+/* /Choose the School That Fits You Best */
+
+/* Copyright */
+.copyright p{
+  background: linear-gradient(360deg, #000E38 0%, #3F186A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text; /* fallback */
+  color: transparent;
+}
+.footer_01{
+  margin-bottom: -65px;
+}
+.back-to-top {
+  position: sticky;
+  left: calc(100vw - 74px);
+  bottom: 20px;
+  background-color: #000E38;
+  width: 45px;
+  height: 45px;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+}
+/* /Copyright */
+/* Appointment */
+
+.appointment_bg{
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 530px;
+}
+
+.appointment_bg::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 120px;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    #EAD7FF 0%,
+    rgba(234, 215, 255, 0) 100%
+  );
+}
+
+.bg_gradient{
+  background: linear-gradient(270deg, #EAD7FF 45.09%, #DEC1FF 100%);
+}
+.appointment_btn{
+  border: 2px solid #000E38;
+  cursor: pointer;
+  width: 230px;
+}
+.appointment p{
+  background: linear-gradient(270deg, #755797 0%, #9B4DF0 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text; /* fallback */
+  color: transparent;
+}
+.appointment h2{
+  background: linear-gradient(360deg, #000E38 0%, #3F186A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text; /* fallback */
+  color: transparent;
+}
+/* .font_large_banner_01 {
+  font-size: 30px;
+} */
+
+/* /Appointment */
+/* Must Visit */
+.exhibition{
+  background: linear-gradient(360deg, #000E38 0%, #3F186A 100%);
+}
+.exhibition_box{
+  border: 2px solid;
+  border-image-source: linear-gradient(315.27deg, #755797 2.63%, #070F3D 93.79%);
+  background: linear-gradient(59.05deg, #DDBFFF 0.39%, #EDDDFF 93.5%);
+  border-radius: 20px;
+  overflow: hidden;
+}
+.exhibition_box h2, .exhibition_box p{
+  background: linear-gradient(360deg, #000E38 0%, #3F186A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text; /* fallback */
+  color: transparent;
+}
+.exhibition_box .icon_01{
+  height: 60px;
+  width: 60px;
+  object-fit: contain;
+  object-position: left;
+}
+.exhibition_carousel .owl-item {
+    display: flex;
+    flex: 1 0 auto
+}
+.exhibition_carousel .item {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    width: 100%
+}
+
+.exhibition_carousel {
+    position: relative;
+}
+.exhibition_carousel .owl-nav img {
+    width: 20px;
+}
+
+.exhibition_carousel .owl-nav{
+  height: auto; 
+  display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-top: 40px;
+    margin-bottom: -75px;
+}
+.exhibition_carousel .owl-nav .owl-next, .exhibition_carousel .owl-nav .owl-prev {
+    border: 1px solid #E1E4ED !important;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    width: 40px;
+}
+.exhibition_carousel .owl-nav .owl-next:hover, .exhibition_carousel .owl-nav .owl-prev:hover{
+    background-color: #fff !important;
+}
+.exhibition_carousel .owl-nav .owl-next:hover img, .exhibition_carousel .owl-nav .owl-prev:hover img{
+    filter: invert(1);
+}
+.exhibition_carousel .owl-stage {
+    display: flex;
+    align-items: stretch;
+}
+.exhibition_carousel .owl-item {
+    display: flex;
+}
+.exhibition_carousel .item {
+    display: flex;
+    width: 100%;
+}
+.exhibition_box {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.curve_bg{
+  height: 150px;;
+  object-position: top;
+  width: 100%;
+}
+
+/* /Must Visit */
+
+/* Footer */
+.footer_icon{
+  height: 35px;
+  width: 35px;
+}
+.footer_logo{
+  height: 80px;
+  object-fit: contain;
+}
+.bg_gradient_footer{
+  background: linear-gradient(360deg, #000E38 0%, #3F186A 100%);
+}
+.bg_gradient_footer p{
+  font-size: 13px;
+}
+
+/* /Footer */
+
+/* Responsive CSS */
+@media (max-width: 992px) {
+  .banner_heading, .form_container, .hero_section{
+    height: auto;
+  }
+  .banner_carousel .owl-stage-outer{
+    padding-top: 80px;
+  }
+  .banner_carousel .owl-item.active.center{
+    margin-top: -40px;
+    z-index: 1;
+  }
+  .font_large_banner{
+    font-size: 40px;;
+  }
+  .hero_section{
+    background: linear-gradient(360deg, #000E38 0%, #3F186A 100%);
+    position: relative;
+    padding-bottom: 120px;
+  }
+  .curve_img_hero{
+    bottom: 0px;
+    height: auto;
+  }
+  .appointment_bg {
+  background-position: bottom;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100%;
+  }
+  .z-2{
+    z-index: 2;
+  }
+  .appointment .bg_gradient{
+    background: unset;
+  }
+  .appointment .row{
+    height: 90vh;
+  }
+  .curve_bg{
+    height: 105px;
+  }
+  .appointment_bg::before {
+    background: unset;
+  }
+  .top_heading {
+  font-size: 26px;
+}
+.appointment .row {
+    height: 80vh;
+  }
+}
+
+/* Mobile CSS */
+@media (max-width: 575px) {
+  .logo_01{
+    height: 85px;
+    margin-bottom: -35px;
+  }
+  .hero_section{
+    padding-bottom: 85px;
+  }
+  .choose_box{
+    height: 350px;
+  }
+  .why_choose .owl-dots .owl-dot{
+    width: 10px;
+    height: 10px;
+  }
+  .appointment_btn{
+    width:200px;
+  }
+  .footer_logo{
+    height: 96px;
+  }
+  .top_heading {
+    font-size: 20px;
+  }
+    .font_large_banner {
+    font-size: 35px;
+  }
+  .heading_lower_text {
+  font-size: 16px;
+}
+.appointment .row {
+    height: 90vh;
+  }
+  .appointment .font_large_banner{
+    font-size:30px;
+  }
+}
